@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neutral-900: #111827;
+  --color-neutral-0: #ffffff;
+}

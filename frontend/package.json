@@ -1,0 +1,26 @@
+{
+  "name": "challenge-entry-level-1",
+  "version": "1.0.0",
+  "description": "Chrome Dino Multiplayer adalah challenge untuk membuat clone dari game Chrome Dino (chrome://dino) dengan twist realtime multiplayer.",
+  "main": "index.js",
+  "scripts": {
+    "build-css:dev": "tailwindcss -i ./styles.css -o ./output.css --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Naufalazmi48/challenge-entry-level-1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Naufalazmi48/challenge-entry-level-1/issues"
+  },
+  "homepage": "https://github.com/Naufalazmi48/challenge-entry-level-1#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.18",
+    "tailwindcss": "^4.1.18"
+  }
+}
